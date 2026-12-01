@@ -73,12 +73,3 @@ cd Living-ASCII-Portrait
 ```bash
 node tools/convert_image.js /path/to/your-photo.jpg
 ```
-
-## 👤 Author
-
-**Shivang Chaubey**
-- GitHub: [https://github.com/shivangdidthat](https://github.com/shivangdidthat)
-
-## 📜 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
