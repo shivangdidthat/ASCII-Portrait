@@ -56,7 +56,6 @@ Living-ASCII-Portrait/
 git clone https://github.com/shivangdidthat/Living-ASCII-Portrait.git
 cd Living-ASCII-Portrait
 ```
-
 ### 2. Run the Project
 
 - Open `index.html` directly in your browser, or right-click inside VS Code and select **Open with Live Server**.
