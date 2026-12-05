@@ -3,7 +3,6 @@
 An interactive, animated ASCII portrait built using HTML, CSS, and JavaScript by **Shivang Chaubey** ([@shivangdidthat](https://github.com/shivangdidthat)). It transforms a portrait into a living digital artwork using ASCII characters, cinematic animations, and interactive visual effects.
 
 ## 🌌 Features
-
 - **ASCII Portrait Rendering** – Converts a portrait into an interactive high-detail ASCII character composition.
 - **Cinematic Reveal** – Characters gradually materialize from top to bottom to reveal the complete portrait.
 - **Animated Hair & Breathing** – Flowing hair strands and subtle breathing motion give the portrait a living appearance.
