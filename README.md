@@ -13,7 +13,6 @@ An interactive, animated ASCII portrait built using HTML, CSS, and JavaScript by
 - **Responsive Design** – Canvas adjusts cleanly to different screen sizes.
 
 ## 🛠️ Tech Stack
-
 - HTML5 & HTML Canvas API
 - CSS3
 - JavaScript (Vanilla ES6+)
