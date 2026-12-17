@@ -19,7 +19,6 @@ An interactive, animated ASCII portrait built using HTML, CSS, and JavaScript by
 - Node.js (optional, for CLI portrait data generation)
 
 ## 📁 Project Structure
-
 ```text
 Living-ASCII-Portrait/
 │
