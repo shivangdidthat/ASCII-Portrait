@@ -1,5 +1,4 @@
 # ✨ Living ASCII Portrait
-
 An interactive, animated ASCII portrait built using HTML, CSS, and JavaScript by **Shivang Chaubey** ([@shivangdidthat](https://github.com/shivangdidthat)). It transforms a portrait into a living digital artwork using ASCII characters, cinematic animations, and interactive visual effects.
 
 ## 🌌 Features
